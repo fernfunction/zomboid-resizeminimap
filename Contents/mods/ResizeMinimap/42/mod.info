@@ -5,5 +5,4 @@ category=features
 description=Resize your minimap like you do with your inventory.
 poster=poster.png
 modversion=1.0
-versionMax=42.20
 versionMin=42.0
